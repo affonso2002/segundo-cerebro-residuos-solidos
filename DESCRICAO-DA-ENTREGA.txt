@@ -1,0 +1,3 @@
+Segundo cérebro com IA sobre gestão de resíduos sólidos urbanos e economia circular no Brasil. O projeto reúne fontes oficiais, acadêmicas e educativas para estudar a Política Nacional de Resíduos Sólidos, coleta seletiva, reciclagem, logística reversa e inclusão de catadoras e catadores. O repositório documenta o objetivo, os critérios de seleção das fontes, a diretriz do notebook, perguntas de validação e materiais de estudo.
+
+Atenção: antes de enviar, substitua o campo do link do notebook no README pelo link compartilhado real e inclua capturas de tela das respostas do notebook com as citações visíveis.
